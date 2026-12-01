@@ -45,7 +45,6 @@ nav a{margin:0 5px}
 </style>
 </head>
 <body>
-
 <header>
 <div class="logo">SmartTools Hub</div>
 <nav>
@@ -56,13 +55,11 @@ nav a{margin:0 5px}
 <a href="#contact">Contact</a>
 </nav>
 </header>
-
 <section class="hero" id="home">
 <h1>All Your Online Tools in One Place</h1>
 <p>Simple, fast and free online tools to make your everyday work easier.</p>
 <input class="search" id="search" type="search" placeholder="Search for a tool..." aria-label="Search tools">
 </section>
-
 <main>
 <section id="categories">
 <div class="section-title">
@@ -77,7 +74,6 @@ nav a{margin:0 5px}
 <div class="card"><div class="symbol">📊</div><h3>Business Tools</h3><p>Helpful calculators for business and finance.</p></div>
 </div>
 </section>
-
 <section class="tools" id="popular">
 <div class="section-title">
 <h2>Popular Tools</h2>
@@ -104,53 +100,45 @@ nav a{margin:0 5px}
 <div class="tool">Loan Calculator <span class="tag">Coming Soon</span></div>
 </div>
 </section>
-
 <section class="info" id="about">
 <h2>About SmartTools Hub</h2>
 <p>SmartTools Hub is being developed as a convenient destination for free online tools. Our goal is to make everyday digital tasks easier with simple, accessible and easy-to-use tools.</p>
 </section>
-
 <section class="info" id="contact">
 <h2>Contact Us</h2>
 <p>For questions, feedback or support, please add your official contact email here before launching the website.</p>
 </section>
-
 <section class="info">
 <h2>Frequently Asked Questions</h2>
 <p><strong>Are the tools free?</strong><br>Our goal is to provide free online tools.</p>
 <p><strong>Are all tools available now?</strong><br>Not yet. Tools will be added and tested gradually.</p>
 </section>
-
 <section class="info">
 <h2>Privacy Policy</h2>
 <p>Our privacy policy will explain what information the website collects and how it is used. A complete policy must be added before public launch.</p>
 </section>
-
 <section class="info">
 <h2>Terms of Use</h2>
 <p>Terms of use will describe the rules and conditions for using SmartTools Hub. Complete terms will be added before launch.</p>
 </section>
-
 <section class="info">
 <h2>Disclaimer</h2>
 <p>Information and tools provided on this website are intended for general use. Please verify important results independently.</p>
 </section>
 </main>
-
 <footer>
 <strong>SmartTools Hub</strong>
 <p>Making everyday digital tasks easier.</p>
 <p>© 2026 SmartTools Hub. All rights reserved.</p>
 </footer>
-
 <script>
 const search = document.getElementById('search');
 const tools = document.querySelectorAll('.tool');
 search.addEventListener('input', function(){
- const query = this.value.toLowerCase();
- tools.forEach(tool => {
-  tool.style.display = tool.textContent.toLowerCase().includes(query) ? '' : 'none';
- });
+const query = this.value.toLowerCase();
+tools.forEach(tool => {
+tool.style.display = tool.textContent.toLowerCase().includes(query) ? '' : 'none';
+});
 });
 </script>
 </body>
