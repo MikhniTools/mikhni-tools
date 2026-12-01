@@ -2,89 +2,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mikhni Tools - Free Online Tools</title>
-  <meta name="description" content="Free online image tools, PDF tools, calculators and developer tools.">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f7fb;
-      color: #172033;
-    }
-    header {
-      background: #101b35;
-      color: white;
-      padding: 22px 7%;
-    }
-    header h1 { margin: 0; }
-    header p { color: #cbd5e1; }
-    .hero {
-      text-align: center;
-      padding: 65px 20px;
-      background: white;
-    }
-    .hero h2 { font-size: 34px; }
-    .hero p { color: #64748b; }
-    .tools {
-      max-width: 1050px;
-      margin: 35px auto;
-      padding: 15px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .tool {
-      background: white;
-      padding: 25px;
-      border-radius: 14px;
-      box-shadow: 0 3px 15px #0000000d;
-    }
-    .tool h3 { color: #2563eb; }
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #101b35;
-      color: white;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SmartTools Hub offers free online image, PDF, developer and calculator tools.">
+<title>SmartTools Hub - Free Online Tools</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f8ff;color:#172554;line-height:1.6}
+header{background:#fff;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;box-shadow:0 2px 12px #0000000c}
+.logo{font-size:25px;font-weight:800;color:#1769e0}
+nav a{color:#334155;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{text-align:center;padding:75px 18px;background:linear-gradient(135deg,#0759d6,#398cf5);color:white}
+.hero h1{font-size:clamp(30px,5vw,48px);margin-bottom:15px}
+.hero p{font-size:17px;max-width:650px;margin:0 auto 25px}
+.search{width:min(100%,550px);padding:16px;border:0;border-radius:10px;font-size:16px;outline:none}
+main{max-width:1150px;margin:auto;padding:45px 20px}
+.section-title{text-align:center;margin-bottom:28px}
+.section-title h2{font-size:29px;color:#123b78}
+.section-title p{color:#64748b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;padding:24px;border-radius:15px;box-shadow:0 5px 20px #1e40af0c;border:1px solid #e5edff;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 25px #1e40af18}
+.card .symbol{font-size:32px;margin-bottom:10px}
+.card h3{color:#164a9a;margin-bottom:7px}
+.card p{font-size:14px;color:#64748b}
+.tools{margin-top:55px}
+.tool-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.tool{background:#fff;padding:15px;border:1px solid #e3ebfa;border-radius:10px;color:#1d4ed8;font-weight:600}
+.tag{display:inline-block;background:#eaf2ff;color:#1769e0;font-size:11px;padding:3px 8px;border-radius:20px;margin-top:8px}
+.info{background:#fff;padding:28px;border-radius:14px;margin-top:35px}
+.info h2{color:#164a9a;margin-bottom:10px}
+.info p{color:#64748b}
+footer{background:#102c57;color:#dbeafe;text-align:center;padding:35px 15px;margin-top:50px}
+footer a{color:#dbeafe;text-decoration:none;margin:8px}
+footer p{margin-top:12px;font-size:13px}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+nav a{margin:0 5px}
+.hero{padding:55px 15px}
+}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Mikhni Tools</h1>
-    <p>Your Everyday Digital Tools</p>
-  </header>
-  <section class="hero">
-    <h2>Free Online Tools for Everyone</h2>
-    <p>Simple, fast and useful tools to make your daily work easier.</p>
-  </section>
-  <main class="tools">
-    <div class="tool">
-      <h3>Image Tools</h3>
-      <p>Resize, compress and convert images easily.</p>
-    </div>
-    <div class="tool">
-      <h3>PDF Tools</h3>
-      <p>Manage and organize your PDF documents.</p>
-    </div>
-    <div class="tool">
-      <h3>Developer Tools</h3>
-      <p>Useful tools for developers and programmers.</p>
-    </div>
-    <div class="tool">
-      <h3>Calculators</h3>
-      <p>Simple and smart everyday calculators.</p>
-    </div>
-    <div class="tool">
-      <h3>Business Tools</h3>
-      <p>Helpful business and finance calculators.</p>
-    </div>
-  </main>
-  <footer>
-    <p>© 2026 Mikhni Tools. All rights reserved.</p>
-  </footer>
+
+<header>
+<div class="logo">SmartTools Hub</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#popular">Popular Tools</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>All Your Online Tools in One Place</h1>
+<p>Simple, fast and free online tools to make your everyday work easier.</p>
+<input class="search" id="search" type="search" placeholder="Search for a tool..." aria-label="Search tools">
+</section>
+
+<main>
+<section id="categories">
+<div class="section-title">
+<h2>Explore Our Categories</h2>
+<p>Choose a category and find the tools you need.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="symbol">🖼️</div><h3>Image Tools</h3><p>Compress, resize, convert and edit images.</p></div>
+<div class="card"><div class="symbol">📄</div><h3>PDF Tools</h3><p>Merge, split and manage PDF documents.</p></div>
+<div class="card"><div class="symbol">💻</div><h3>Developer Tools</h3><p>Useful tools for developers and programmers.</p></div>
+<div class="card"><div class="symbol">🧮</div><h3>Calculators</h3><p>Quick and easy everyday calculations.</p></div>
+<div class="card"><div class="symbol">📊</div><h3>Business Tools</h3><p>Helpful calculators for business and finance.</p></div>
+</div>
+</section>
+
+<section class="tools" id="popular">
+<div class="section-title">
+<h2>Popular Tools</h2>
+<p>Our tools directory is being built. More tools will be added soon.</p>
+</div>
+<div class="tool-list" id="toolList">
+<div class="tool">Image Compressor <span class="tag">Coming Soon</span></div>
+<div class="tool">Image Resizer <span class="tag">Coming Soon</span></div>
+<div class="tool">Image Converter <span class="tag">Coming Soon</span></div>
+<div class="tool">JPG to PNG <span class="tag">Coming Soon</span></div>
+<div class="tool">PDF Merger <span class="tag">Coming Soon</span></div>
+<div class="tool">PDF Splitter <span class="tag">Coming Soon</span></div>
+<div class="tool">PDF Compressor <span class="tag">Coming Soon</span></div>
+<div class="tool">JSON Formatter <span class="tag">Coming Soon</span></div>
+<div class="tool">HTML Formatter <span class="tag">Coming Soon</span></div>
+<div class="tool">Base64 Encoder <span class="tag">Coming Soon</span></div>
+<div class="tool">Age Calculator <span class="tag">Coming Soon</span></div>
+<div class="tool">Percentage Calculator <span class="tag">Coming Soon</span></div>
+<div class="tool">BMI Calculator <span class="tag">Coming Soon</span></div>
+<div class="tool">Unit Converter <span class="tag">Coming Soon</span></div>
+<div class="tool">Profit Calculator <span class="tag">Coming Soon</span></div>
+<div class="tool">VAT Calculator <span class="tag">Coming Soon</span></div>
+<div class="tool">Discount Calculator <span class="tag">Coming Soon</span></div>
+<div class="tool">Loan Calculator <span class="tag">Coming Soon</span></div>
+</div>
+</section>
+
+<section class="info" id="about">
+<h2>About SmartTools Hub</h2>
+<p>SmartTools Hub is being developed as a convenient destination for free online tools. Our goal is to make everyday digital tasks easier with simple, accessible and easy-to-use tools.</p>
+</section>
+
+<section class="info" id="contact">
+<h2>Contact Us</h2>
+<p>For questions, feedback or support, please add your official contact email here before launching the website.</p>
+</section>
+
+<section class="info">
+<h2>Frequently Asked Questions</h2>
+<p><strong>Are the tools free?</strong><br>Our goal is to provide free online tools.</p>
+<p><strong>Are all tools available now?</strong><br>Not yet. Tools will be added and tested gradually.</p>
+</section>
+
+<section class="info">
+<h2>Privacy Policy</h2>
+<p>Our privacy policy will explain what information the website collects and how it is used. A complete policy must be added before public launch.</p>
+</section>
+
+<section class="info">
+<h2>Terms of Use</h2>
+<p>Terms of use will describe the rules and conditions for using SmartTools Hub. Complete terms will be added before launch.</p>
+</section>
+
+<section class="info">
+<h2>Disclaimer</h2>
+<p>Information and tools provided on this website are intended for general use. Please verify important results independently.</p>
+</section>
+</main>
+
+<footer>
+<strong>SmartTools Hub</strong>
+<p>Making everyday digital tasks easier.</p>
+<p>© 2026 SmartTools Hub. All rights reserved.</p>
+</footer>
+
+<script>
+const search = document.getElementById('search');
+const tools = document.querySelectorAll('.tool');
+search.addEventListener('input', function(){
+ const query = this.value.toLowerCase();
+ tools.forEach(tool => {
+  tool.style.display = tool.textContent.toLowerCase().includes(query) ? '' : 'none';
+ });
+});
+</script>
 </body>
 </html>
-
